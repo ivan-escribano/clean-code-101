@@ -49,7 +49,7 @@ This guide covers 9 practical principles — with real examples, not academic th
 1. [Names That Speak for Themselves](#chapter-1--names-that-speak-for-themselves)
 2. [Functions: Small, Focused, Honest](#chapter-2--functions-small-focused-honest)
 3. [The 3 Principles That Change Everything: KISS, DRY, YAGNI](#chapter-3--the-3-principles-that-change-everything-kiss-dry-yagni)
-4. [Separation of Responsibilities (SRP + Structure)](#cha➔pter-4--separation-of-responsibilities-srp--structure)
+4. [Separation of Responsibilities (SRP + Structure)](#chapter-4--separation-of-responsibilities-srp--structure)
 5. [Comments: When Yes, When No, and Why Less Is More](#chapter-5--comments-when-yes-when-no-and-why-less-is-more)
 6. [Error Handling Without Polluting Your Code](#chapter-6--error-handling-without-polluting-your-code)
 7. [Code Smells: Detecting Problems Before They Explode](#chapter-7--code-smells-detecting-problems-before-they-explode)
