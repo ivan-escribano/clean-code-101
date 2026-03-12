@@ -4,6 +4,46 @@ _For devs who want judgment, not definitions._
 
 ---
 
+## What Is Clean Code?
+
+Clean code is code that is easy to read, easy to understand, and easy to change. Not for the machine , the machine doesn't care. For the **next developer** who will read it. And that developer is often your future self.
+
+The term was popularized by Robert C. Martin (Uncle Bob) in his book _Clean Code: A Handbook of Agile Software Craftsmanship_ (2008), but the ideas behind it come from decades of software engineering experience.
+
+### Why Should You Care?
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│  You spend ~10x more time READING code than WRITING it.    │
+│                                                             │
+│  If reading is hard → everything is hard:                   │
+│  debugging, extending, reviewing, onboarding.               │
+│                                                             │
+│  Clean code is not about aesthetics.                        │
+│  It's about reducing the cost of change.                    │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+```
+
+### What Clean Code Is NOT
+
+- It's **not about following rules blindly**. Every principle has exceptions.
+- It's **not about writing less code**. Sometimes more explicit code is cleaner.
+- It's **not about perfection**. It's about making conscious trade-offs.
+- It's **not only for senior devs**. The earlier you learn it, the faster you grow.
+
+### The Core Idea
+
+> _"Any fool can write code that a computer can understand. Good programmers write code that humans can understand."_
+> — Martin Fowler
+
+Clean code comes down to **empathy**: writing code with the reader in mind. Every name you choose, every function you split, every abstraction you create (or don't) is a decision that either helps or hurts the next person.
+
+This guide covers 9 practical principles — with real examples, not academic theory. Each one answers the same question: **how do I write code that my team (and future me) will thank me for?**
+
+---
+
 ## Table of Contents
 
 1. [Names That Speak for Themselves](#chapter-1--names-that-speak-for-themselves)

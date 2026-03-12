@@ -195,3 +195,5 @@ const result = processOrder({
 
 console.log("Result:", result);
 console.log("Orders in DB:", db.orders);
+
+export {};
